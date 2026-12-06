@@ -1,0 +1,11 @@
+{
+  "name": "Chikkaballapur Bus Stand - Nandi Cross (demo)",
+  "stops": [
+    {"name": "Chikkaballapur Bus Stand", "lat": 13.4351, "lng": 77.7275},
+    {"name": "Town Circle", "lat": 13.4270, "lng": 77.7285},
+    {"name": "BB Road Junction", "lat": 13.4170, "lng": 77.7275},
+    {"name": "SJCIT College Gate", "lat": 13.4040, "lng": 77.7260},
+    {"name": "Agalagurki Cross", "lat": 13.3930, "lng": 77.7230},
+    {"name": "Nandi Cross", "lat": 13.3820, "lng": 77.7180}
+  ]
+}

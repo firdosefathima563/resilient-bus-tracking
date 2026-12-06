@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+backend/.env
+backend/*.db
+backend/models_store/*.joblib
+node_modules/
+dist/
+frontend/.env
+backend/data/synthetic_gps.csv
+backend/models_store/*.json
+backend/models_store/*.csv

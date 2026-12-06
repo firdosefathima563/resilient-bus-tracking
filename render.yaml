@@ -1,0 +1,18 @@
+# Render "Blueprint": New > Blueprint > choose your GitHub repository.
+services:
+  - type: web
+    name: bus-tracking-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python ml/generate_training_data.py && python ml/train_models.py && python ml/evaluate.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: ADMIN_TOKEN
+        sync: false      # Render asks you to type it
+      - key: SEED_DRIVER_PIN
+        sync: false
+      - key: CORS_ORIGINS
+        value: "*"       # replace with your frontend address after deploying it
